@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "hash": "ef898fdcadfd4a7a12d6615fd4190fe2c1dec6e1782af2d90f6628075651b9fe",
+ "built": "2026-12-03T08:19:27+0200",
+ "built_epoch": 1796278767,
+ "label": "2026-12-03 08:19 ef898fd",
+ "min_native": 2,
+ "base": "b/ef898fdcadfd4a7a12d6615fd4190fe2c1dec6e1782af2d90f6628075651b9fe/",
+ "files": [
+  {
+   "p": "assets/index-CYuFmpoV.js",
+   "sha256": "44c83252c866e0fbbb7abad560c9cea225e26f4d45ed874ae266735e7a11012f",
+   "size": 242952
+  },
+  {
+   "p": "assets/index-_CGadnBH.css",
+   "sha256": "77861d24d13a16687b648c79d5324fc2060b6a1e263dfd9d7c7f7dffa7db9329",
+   "size": 24631
+  },
+  {
+   "p": "grok-bot-icon.png",
+   "sha256": "b33302f0b3e31b33c0875a4a4162c2d653cae22085763b0a66dc76f194858a6e",
+   "size": 14677
+  },
+  {
+   "p": "index.html",
+   "sha256": "50e04b502003f7806cbdf931c9e24833e6072a7bffa583148c89abaea23b9198",
+   "size": 433
+  }
+ ],
+ "app": "ai.grokbot.papergrid",
+ "note": "Paper Grid web UI (paper account only). The app verifies each file's sha256 before using it."
+}
