@@ -1,16 +1,16 @@
 {
  "v": 1,
- "hash": "f4446b9c49a9ae960c7c906747e07b1cff7dabcd84406af6a927fb387f144cef",
- "built": "2026-12-17T15:55:04+0200",
- "built_epoch": 1797515704,
- "label": "2026-12-17 15:55 f4446b9",
+ "hash": "60c6540d89191e2abee0e2eda693dc2b38bee9b44d4d26016bbd73725c1ba47f",
+ "built": "2026-12-17T17:24:22+0200",
+ "built_epoch": 1797521062,
+ "label": "2026-12-17 17:24 60c6540",
  "min_native": 2,
- "base": "b/f4446b9c49a9ae960c7c906747e07b1cff7dabcd84406af6a927fb387f144cef/",
+ "base": "b/60c6540d89191e2abee0e2eda693dc2b38bee9b44d4d26016bbd73725c1ba47f/",
  "files": [
   {
-   "p": "assets/index-BYI6X7eZ.js",
-   "sha256": "c7e4a1d2f0e2eebb28c376e1047816b6f5ead0674e965a735dfe24d58d3accc8",
-   "size": 292413
+   "p": "assets/index-C4mCKO2H.js",
+   "sha256": "e3644cf8d6f127e04fe52ded7d685a32032635bd7c865a10e581f78d4f71431a",
+   "size": 292286
   },
   {
    "p": "assets/index-_CGadnBH.css",
@@ -24,7 +24,7 @@
   },
   {
    "p": "index.html",
-   "sha256": "e94eb6ddff8d18e12f6de8796f015803e5f5611b7e308b8c1029eb4469d09d61",
+   "sha256": "0b20c2f697a7da4053cedf5a9a13ce12f69e246adb87a76a4db0a85343db0e87",
    "size": 433
   }
  ],
