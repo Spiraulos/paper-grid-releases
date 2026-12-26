@@ -1,21 +1,21 @@
 {
  "v": 1,
- "hash": "79d4532027afc72c1fb09a4d1e165d8f8649bc1459f15a277718a1224473deb8",
- "built": "2026-12-26T09:47:58+0200",
- "built_epoch": 1798271278,
- "label": "2026-12-26 09:47 79d4532",
+ "hash": "f7f5ca5e0d7f1c8a92a5af12c993c8e12f13c3c4eb560112e0d728bc06a8f2c3",
+ "built": "2026-12-26T12:15:36+0200",
+ "built_epoch": 1798280136,
+ "label": "2026-12-26 12:15 f7f5ca5",
  "min_native": 2,
- "base": "b/79d4532027afc72c1fb09a4d1e165d8f8649bc1459f15a277718a1224473deb8/",
+ "base": "b/f7f5ca5e0d7f1c8a92a5af12c993c8e12f13c3c4eb560112e0d728bc06a8f2c3/",
  "files": [
-  {
-   "p": "assets/index-BpNSfbVE.js",
-   "sha256": "5091873f0ab0b8e5da91f20bce0fd5a320e4ea70d60949cf44db5af7e4b40e7d",
-   "size": 352784
-  },
   {
    "p": "assets/index-Ck49x0mw.css",
    "sha256": "e37b0d36a8d591d0922d3e79357f5cf3956db9ea2f3d097e35d17b3322060fe7",
    "size": 27204
+  },
+  {
+   "p": "assets/index-UmfBfZgw.js",
+   "sha256": "b91ba55ee2381f041ceb1dbc0f804a497691c4fabd2b70fcca3dfeef00b96273",
+   "size": 357406
   },
   {
    "p": "grok-bot-icon.png",
@@ -24,7 +24,7 @@
   },
   {
    "p": "index.html",
-   "sha256": "6a1c59b8c6e75d70f7c178c6473daf61d8d1f406dbcd2054fc685541f1dd876e",
+   "sha256": "99eb3b2e203baabd121258589ef0143e54be3da1d7874924c7908ec5b3dbf31f",
    "size": 433
   }
  ],
