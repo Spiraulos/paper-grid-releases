@@ -1,11 +1,11 @@
 {
  "v": 1,
- "hash": "98000e9eab43b99b08d6a261771dd5ed18f04175ff8e250e8dda50a65023960f",
- "built": "2026-12-30T21:44:04+0200",
- "built_epoch": 1798659844,
- "label": "2026-12-30 21:44 98000e9",
+ "hash": "56f914ae6c268da3cc5cbfa8abcef38c65ddcd27e3075cf3602eae4dd1236df1",
+ "built": "2026-12-30T21:58:16+0200",
+ "built_epoch": 1798660696,
+ "label": "2026-12-30 21:58 56f914a",
  "min_native": 2,
- "base": "b/98000e9eab43b99b08d6a261771dd5ed18f04175ff8e250e8dda50a65023960f/",
+ "base": "b/56f914ae6c268da3cc5cbfa8abcef38c65ddcd27e3075cf3602eae4dd1236df1/",
  "files": [
   {
    "p": "assets/index-DpNnCKtO.css",
@@ -13,9 +13,9 @@
    "size": 27360
   },
   {
-   "p": "assets/index-mWfCSQ1R.js",
-   "sha256": "379183e6a1b64242b4428369254f79588047498b4f0adc7da27593ee66ec79f4",
-   "size": 392732
+   "p": "assets/index-DrH6oT1O.js",
+   "sha256": "5f4418d2289992ac68c04ef718e3754da6fdafbe9c21f1414f92fccc0f5df7c4",
+   "size": 396903
   },
   {
    "p": "grok-bot-icon.png",
@@ -24,7 +24,7 @@
   },
   {
    "p": "index.html",
-   "sha256": "ab1d0ccc82f2e0ce24a7b1fe619333bdd99ab3a9604603f84618743035fd5e76",
+   "sha256": "4b164c354332047fc0247866935a6294d2cb68c4bc8bb19d57c2ec4b1ef6a1fd",
    "size": 433
   }
  ],
