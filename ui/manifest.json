@@ -1,16 +1,16 @@
 {
  "v": 1,
- "hash": "31eb02f44883f512a0b98ed457de9db9772d1a2ff33adb2f1ca4b8ae05423d55",
- "built": "2026-12-30T09:19:42+0200",
- "built_epoch": 1798615182,
- "label": "2026-12-30 09:19 31eb02f",
+ "hash": "cb60be5c7fd89e0020667c9352c180492d56fe6c133f2a6229727c6458dd82b1",
+ "built": "2026-12-30T09:34:49+0200",
+ "built_epoch": 1798616089,
+ "label": "2026-12-30 09:34 cb60be5",
  "min_native": 2,
- "base": "b/31eb02f44883f512a0b98ed457de9db9772d1a2ff33adb2f1ca4b8ae05423d55/",
+ "base": "b/cb60be5c7fd89e0020667c9352c180492d56fe6c133f2a6229727c6458dd82b1/",
  "files": [
   {
-   "p": "assets/index-CCUQQ9_O.js",
-   "sha256": "23517406a0c79d4df1af5da3327413b667650ee98c0789c59fcba2bd75eabf8b",
-   "size": 360282
+   "p": "assets/index-CDlmGdGU.js",
+   "sha256": "d1ff6712382a2b4633af1bd60e7d37bd5724e5fc59ce94e55a4c2863030efc57",
+   "size": 360204
   },
   {
    "p": "assets/index-Ck49x0mw.css",
@@ -24,7 +24,7 @@
   },
   {
    "p": "index.html",
-   "sha256": "0d183ba62f2dbc0a97ca052c6689712fe3894de340dfd8d2d5ef88aec6eed317",
+   "sha256": "0f0d072a8ab6dfc5accfcdd15e7fed77f6a39bc2b7826e8b7241d4eaa892ce60",
    "size": 433
   }
  ],
